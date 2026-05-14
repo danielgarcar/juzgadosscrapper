@@ -1,0 +1,7 @@
+playwright==1.48.0
+python-dotenv==1.0.0
+requests==2.32.3
+beautifulsoup4==4.12.3
+openpyxl==3.11.5
+PyQt5==5.15.10
+rich==13.7.1

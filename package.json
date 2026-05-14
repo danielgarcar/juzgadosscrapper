@@ -1,0 +1,22 @@
+{
+  "name": "bot-extraccion-jdos",
+  "version": "1.0.0",
+  "description": "Bot de scraping y extracción de datos con Playwright",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "scrape": "node src/scraper.js",
+    "test": "jest"
+  },
+  "keywords": ["scraping", "playwright", "extraction"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.48.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

@@ -1,0 +1,6 @@
+{
+    "headless": false,
+    "timeout": 30000,
+    "output_dir": "",
+    "chromium_path": ""
+}
